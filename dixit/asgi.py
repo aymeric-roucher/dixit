@@ -1,5 +1,5 @@
 """
-ASGI config for quotation_finder project.
+ASGI config for dixit project.
 
 It exposes the ASGI callable as a module-level variable named ``application``.
 
@@ -11,6 +11,6 @@ import os
 
 from django.core.asgi import get_asgi_application
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'quotation_finder.settings')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'dixit.settings')
 
 application = get_asgi_application()
